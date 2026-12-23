@@ -1,0 +1,17 @@
+Model,Inputs,Setting,Training F1,Validation F1
+Logistic regression,Words,C = 0.1,0.0,0.0
+Logistic regression,Words + country,C = 0.1,0.0,0.0
+Logistic regression,Words,C = 1,0.6005582922824301,0.4604395604395604
+Logistic regression,Words + country,C = 1,0.6005582922824301,0.43479853479853475
+Logistic regression,Words,C = 10,0.7651719114219114,0.5646886446886447
+Logistic regression,Words + country,C = 10,0.7841491841491841,0.5383333333333333
+Logistic regression,Words,C = 100,0.7765845748454445,0.5467620099199045
+Logistic regression,Words + country,C = 100,0.7951546614752326,0.5210425039581049
+Decision tree,Words,Depth = 2,0.5495777710806988,0.5318847818847819
+Decision tree,Words + country,Depth = 2,0.5495777710806988,0.5318847818847819
+Decision tree,Words,Depth = 4,0.6879214471448873,0.6337535014005602
+Decision tree,Words + country,Depth = 4,0.6879214471448873,0.6337535014005602
+Decision tree,Words,Depth = 8,0.7649361749361749,0.6260611937082525
+Decision tree,Words + country,Depth = 8,0.7647907647907648,0.5925317819435466
+Decision tree,Words,Depth = unlimited,0.794689368602412,0.563021978021978
+Decision tree,Words + country,Depth = unlimited,0.8266172872310978,0.5680672268907563
